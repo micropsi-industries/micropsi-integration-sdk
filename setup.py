@@ -36,6 +36,6 @@ setup(
             "mirai-dev-client=micropsi_integration_sdk.dev_client:main",
         ],
     },
-    python_requires=">=3.10, <4",
+    python_requires=">=3.14, <4",
     license="MIT",
 )
